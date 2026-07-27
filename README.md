@@ -1,4 +1,5 @@
 # 📊 Projeto — Machine Learning Aplicado ao Diagnóstico de Hipertireoidismo
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/e3502291-b2a2-4a1a-8c99-d14bb0cd2e9e" />
 
 ## 📌 Sobre o Projeto
 
@@ -141,7 +142,6 @@ Random Forest |	0,81 |	0,98
 
 ### Implicação prática: Um modelo preditivo como este pode auxiliar profissionais da saúde na triagem inicial de pacientes, contribuindo para diagnósticos mais rápidos e reduzindo o risco de casos positivos não identificados. Deve ser utilizado como ferramenta de apoio, nunca como substituto da avaliação médica.
 
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/e3502291-b2a2-4a1a-8c99-d14bb0cd2e9e" />
 
 
 ### 𓂃🖊 Apresentação Storytelling: <[https://canva.link/lbkaeskb6mf3bwj](https://canva.link/p1eo3bn9gbao99x)>
